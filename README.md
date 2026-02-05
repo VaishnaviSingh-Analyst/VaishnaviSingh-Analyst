@@ -1,5 +1,5 @@
  <h1 align="center">
- <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=B3C8CF&width=500&lines=Hi+there!+👋+I'm+Vaishnavi+Singh.;An+Aspiring+Data+Analyst+and+Developer.;Welcome+to+my+GitHub+Profile!" alt="Typing Animation">
+ <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=B3C8CF&width=500&lines=Hi+there!+👋+I'm+Vaishnavi+Singh.;An+Aspiring+Data+Analyst.;Welcome+to+my+GitHub+Profile!" alt="Typing Animation">
 </h1>
 <p>
 <img align="right" alt="Coding" width="400" src="https://raw.githubusercontent.com/alexandvo/static-files/main/coding-penguin.gif">
